@@ -1,7 +1,7 @@
 import type { NavItem } from '@/types';
 
 export const profile = {
-  name: 'Haribabu Chinthakunta',
+  name: 'Haribabu',
   firstName: 'Haribabu',
   shortName: 'Haribabu',
   // Professional title verified from resume.
