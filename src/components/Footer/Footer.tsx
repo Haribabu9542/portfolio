@@ -132,9 +132,9 @@ export default function Footer() {
           <Typography variant="body2" color="text.secondary">
             © {year} {profile.name}. All rights reserved.
           </Typography>
-          <Typography variant="body2" color="text.secondary">
+          {/* <Typography variant="body2" color="text.secondary">
             Built with React, TypeScript & Material UI.
-          </Typography>
+          </Typography> */}
         </Box>
       </Container>
 
