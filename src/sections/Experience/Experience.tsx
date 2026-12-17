@@ -16,7 +16,7 @@ export default function Experience() {
         description="Roles where I turned engineering into measurable business impact."
       />
 
-      <Box sx={{ position: 'relative', maxWidth: 920, mx: 'auto', pl: { xs: 40, md: 0 } }}>
+      <Box sx={{ position: 'relative', maxWidth: 920, mx: 'auto', pl: { xs: 5, md: 0 } }}>
         {/* Vertical line */}
         <Box
           sx={{

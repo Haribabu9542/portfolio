@@ -121,6 +121,16 @@ test.describe('Routing', () => {
 });
 
 test.describe('Mobile navigation', () => {
+  test('experience timeline cards remain readable on mobile', async ({ page }) => {
+    if ((page.viewportSize()?.width ?? 0) > 600) test.skip();
+
+    await page.goto('/');
+    const card = page.locator('#experience .MuiPaper-root').first();
+    await expect(card).toBeVisible();
+    const bounds = await card.boundingBox();
+    expect(bounds?.width).toBeGreaterThan((page.viewportSize()?.width ?? 0) * 0.7);
+  });
+
   test('hamburger opens and closes the drawer', async ({ page }) => {
     await page.goto('/');
     const menuBtn = page.getByRole('button', { name: 'Open menu' });
