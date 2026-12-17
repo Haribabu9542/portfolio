@@ -1,0 +1,106 @@
+import {
+  Coffee,
+  Code,
+  Storage,
+  Language,
+  Palette,
+  AutoAwesome,
+  Devices,
+  Spa,
+  Lock,
+  Hub,
+  Api,
+  Schedule,
+  Layers,
+  Cloud,
+  Build,
+  Settings,
+  AccountTree,
+  Source,
+  BugReport,
+  Description,
+  Insights,
+  Stream,
+  RssFeed,
+} from '@mui/icons-material';
+import type { SkillCategory } from '@/types';
+
+export const skillCategories: SkillCategory[] = [
+  {
+    title: 'Programming Languages',
+    icon: <span style={{ fontSize: 22 }}>{'</>'}</span>,
+    skills: [
+      { name: 'Java', proficiency: 95, icon: <Coffee />, note: 'Primary backend language' },
+      { name: 'JavaScript', proficiency: 80, icon: <Code /> },
+      { name: 'SQL', proficiency: 88, icon: <Storage /> },
+      { name: 'HTML5', proficiency: 82, icon: <Language /> },
+      { name: 'CSS3', proficiency: 80, icon: <Palette /> },
+    ],
+  },
+  {
+    title: 'Frontend Development',
+    icon: <Devices />,
+    skills: [
+      { name: 'React.js', proficiency: 80, icon: <AutoAwesome /> },
+      { name: 'Responsive UI', proficiency: 82, icon: <Devices /> },
+      { name: 'HTML5', proficiency: 82, icon: <Language /> },
+      { name: 'CSS3', proficiency: 80, icon: <Palette /> },
+    ],
+  },
+  {
+    title: 'Backend Development',
+    icon: <Hub />,
+    skills: [
+      { name: 'Spring Boot', proficiency: 93, icon: <Spa /> },
+      { name: 'Spring Security (JWT)', proficiency: 90, icon: <Lock /> },
+      { name: 'JPA / Hibernate', proficiency: 88, icon: <Storage /> },
+      { name: 'Microservices', proficiency: 88, icon: <Hub /> },
+      { name: 'REST APIs', proficiency: 92, icon: <Api /> },
+      { name: 'Spring Scheduler', proficiency: 80, icon: <Schedule /> },
+    ],
+  },
+  {
+    title: 'Databases',
+    icon: <Storage />,
+    skills: [
+      { name: 'MySQL', proficiency: 88, icon: <Storage /> },
+      { name: 'PostgreSQL', proficiency: 82, icon: <Storage /> },
+      { name: 'Cassandra', proficiency: 75, icon: <Storage /> },
+      { name: 'SQL', proficiency: 88, icon: <Storage /> },
+    ],
+  },
+  {
+    title: 'Cloud & DevOps',
+    icon: <Cloud />,
+    skills: [
+      { name: 'AWS (EC2 / S3)', proficiency: 65, icon: <Cloud />, note: 'Working knowledge' },
+      { name: 'Docker', proficiency: 82, icon: <Layers /> },
+      { name: 'Kubernetes', proficiency: 75, icon: <Cloud /> },
+      { name: 'Jenkins', proficiency: 80, icon: <Build /> },
+      { name: 'Helm', proficiency: 70, icon: <Settings /> },
+      { name: 'Nexus', proficiency: 70, icon: <AccountTree /> },
+    ],
+  },
+  {
+    title: 'Developer Tools',
+    icon: <Settings />,
+    skills: [
+      { name: 'Git', proficiency: 90, icon: <Source /> },
+      { name: 'JUnit', proficiency: 85, icon: <BugReport /> },
+      { name: 'Swagger / OpenAPI', proficiency: 85, icon: <Description /> },
+      { name: 'Maven', proficiency: 82, icon: <Build /> },
+      { name: 'OpenTelemetry / Zipkin', proficiency: 72, icon: <Insights /> },
+    ],
+  },
+  {
+    title: 'Frameworks & Libraries',
+    icon: <Spa />,
+    skills: [
+      { name: 'Spring Ecosystem', proficiency: 93, icon: <Spa /> },
+      { name: 'Hibernate', proficiency: 88, icon: <Storage /> },
+      { name: 'React', proficiency: 80, icon: <AutoAwesome /> },
+      { name: 'Apache Kafka', proficiency: 78, icon: <Stream /> },
+      { name: 'MQTT', proficiency: 76, icon: <RssFeed /> },
+    ],
+  },
+];

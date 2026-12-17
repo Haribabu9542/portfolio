@@ -1,0 +1,35 @@
+/* Global guards to keep the layout inside the viewport on small screens.
+   The portfolio uses several `direction="row"` MUI Stacks whose text children
+   have an implicit `min-width: auto`, which forces horizontal page overflow on
+   phones (navbar buttons get pushed off-screen). These rules let those children
+   shrink so long text wraps instead of expanding the page. */
+
+html,
+body,
+#root {
+  max-width: 100%;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+/* Allow flex children to shrink below their content size. */
+.MuiStack-root {
+  min-width: 0;
+}
+
+.MuiStack-root > .MuiBox-root {
+  min-width: 0;
+}
