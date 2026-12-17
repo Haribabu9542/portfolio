@@ -78,7 +78,6 @@ export default function Experience() {
                         sx={{
                           width: 40,
                           height: 40,
-                          flexShrink: 0,
                           borderRadius: 2,
                           display: 'grid',
                           placeItems: 'center',
@@ -88,7 +87,7 @@ export default function Experience() {
                       >
                         <WorkOutline fontSize="small" />
                       </Box>
-                      <Box sx={{ minWidth: 0 }}>
+                      <Box>
                         <Typography sx={{ fontWeight: 700, fontSize: 16 }}>{exp.role}</Typography>
                         <Typography variant="body2" sx={{ color: 'primary.main', fontWeight: 600 }}>
                           {exp.company}
